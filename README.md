@@ -1,18 +1,22 @@
-# Voice to Text for Windows and Mac
+# Spokes for Windows and Mac
 
-Voice to Text Offline Keyboard lets you dictate on your phone with a speech model that runs on your own computer. This page is where you get the free computer program that the phone keyboard talks to.
+Spokes is a voice keyboard for your phone. Its name was Voice to Text Offline Keyboard before. This page is where you get the free program for your computer. It runs a larger speech model for your phone, and on Windows it also lets you dictate on the computer itself.
+
+From version 1.1 the phone app can also turn English speech into text without a computer.
+
+The short way: [parzotech.com/spokes](https://parzotech.com/spokes/)
 
 ## Download
 
-**[Download the latest Voice to Text](https://github.com/Geozstevenzz/voice-to-text/releases/latest)**
+**[Download the latest Spokes](https://github.com/Geozstevenzz/voice-to-text/releases/latest)**
 
 On that page, under Assets, click the file for your computer:
 
 | Your computer | File |
 |---|---|
-| Windows 10 or 11 | `Voice-to-Text-Offline-Keyboard-Setup-<version>.exe` |
-| Mac with an Apple chip (M1 or later) | `Voice-to-Text-Offline-Keyboard-<version>-arm64.dmg` |
-| Mac with an Intel processor | `Voice-to-Text-Offline-Keyboard-<version>-x64.dmg` |
+| Windows 10 or 11 | `Spokes-Setup-<version>.exe` |
+| Mac with an Apple chip (M1 or later) | `Spokes-<version>-arm64.dmg` |
+| Mac with an Intel processor | `Spokes-<version>-x64.dmg` |
 
 Not sure which Mac you have? Open the Apple menu and choose About This Mac.
 
@@ -20,13 +24,13 @@ Not sure which Mac you have? Open the Apple menu and choose About This Mac.
 
 1. Run the file you downloaded.
 2. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. The installer is not code-signed yet, so Windows warns about it.
-3. Voice to Text opens and walks you through the rest. It installs Tailscale, downloads the speech model and shows a code for your phone to scan.
+3. Spokes opens and walks you through the rest. It installs Tailscale, downloads the speech model and shows a code for your phone to scan.
 
 ## Install on a Mac
 
-1. Open the file you downloaded and drag Voice to Text to the Applications folder.
-2. Open Voice to Text from the Applications folder. If your Mac asks whether to open an app downloaded from the internet, choose **Open**.
-3. Voice to Text walks you through the rest. It downloads the Tailscale installer and opens it, downloads the speech model and shows a code for your phone to scan. Afterwards it stays in the menu bar.
+1. Open the file you downloaded and drag the app to the Applications folder. Its file is still named Voice to Text.
+2. Open it from the Applications folder. If your Mac asks whether to open an app downloaded from the internet, choose **Open**.
+3. Spokes walks you through the rest. It downloads the Tailscale installer and opens it, downloads the speech model and shows a code for your phone to scan. Afterwards it stays in the menu bar.
 
 Macs with an Apple chip are faster. A Mac with an Intel processor may type your text when you stop talking instead of while you talk.
 
@@ -34,7 +38,7 @@ Macs with an Apple chip are faster. A Mac with an Intel processor may type your 
 
 - Windows 10 or 11 (64-bit), or a Mac with macOS 13 or later.
 - About 2 GB of free disk space for the speech model.
-- The Voice to Text Offline Keyboard app on your phone, from the App Store or Google Play.
+- The Spokes app on your phone, from the [App Store](https://apps.apple.com/app/id6850533799) or [Google Play](https://play.google.com/store/apps/details?id=com.ujakazi.voicekeyboard). On Windows you can also use it without a phone, free for 7 days.
 - A free Tailscale account. Your phone reaches your computer through it, so your voice never goes through our servers. We don't run any.
 
 ## Help
